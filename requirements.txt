@@ -8,5 +8,5 @@ openpyxl
 fastapi
 uvicorn
 python-multipart
-torch
-torchvision
+# torch
+# torchvision
